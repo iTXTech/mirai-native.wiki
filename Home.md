@@ -5,6 +5,8 @@ Mirai Native Wiki, built by PeratX.
 Copyright (C) 2020 iTX Technologies All Rights Reserved.
 ```
 
+## [Mirai Native API 文档](NativeAPIs)
+
 ## Mirai Native 目录结构
 
 ```
@@ -36,18 +38,18 @@ Copyright (C) 2020 iTX Technologies All Rights Reserved.
 
 ### 重要：如果你正在使用控制台版Mirai-console(Pure)则需要进行以下步骤
 
-1. 完成上述安装过程并登录账号，你将会看到，此时控制台将会卡死
+1. 完成上述安装过程并登录账号，你将会看到，此时控制台大概率会卡死
 
 ``` 
-12:45:02 [INFO] [MiraiNative] [NP io.github.richardchien.coolqhttpapi 配置] 没有找到配置文件，写入默认配置
-12:45:02 [INFO] [MiraiNative] [NP io.github.richardchien.coolqhttpapi 配置] 已加载的配置：
+12:45:02 [INFO] [MiraiNative] [CQHTTP 配置] 没有找到配置文件，写入默认配置
+12:45:02 [INFO] [MiraiNative] [CQHTTP 配置] 已加载的配置：
 ```
 2. 关闭软件
-3. 在cqhttp的配置文件内进行以下修改
+3. 在`CQHTTP`的配置文件内进行以下修改
 
 ```
-"show_log_console": false    //不弹出独立控制台
-"disable_coolq_log": false   //此设置项目可能需要手动添加
+"show_log_console": false,    //不弹出独立控制台
+"disable_coolq_log": false    //取消禁言酷Q日志系统，此设置项目可能需要手动添加
 ```
 
 除以上修改外请按照你的需求自行修改其他配置项目
@@ -55,9 +57,9 @@ Copyright (C) 2020 iTX Technologies All Rights Reserved.
 4. 开启软件并完成登录，你会在mirai-console的控制台看到类似以下的内容
 
 ```
- 12:51:08 [INFO] [MiraiNative] [NP io.github.richardchien.coolqhttpapi 日志] 日志系统初始化完成
- 12:51:08 [INFO] [MiraiNative] [NP io.github.richardchien.coolqhttpapi 日志] 请在 酷Q 主目录的 MiraiNative\io.github.richardchien.coolqhttpapi\log\ 中查看日志文件
- 12:51:08 [INFO] [MiraiNative] [NP io.github.richardchien.coolqhttpapi HTTP] 开启 HTTP 服务器成功，开始监听 http://[::]:5700
+ 12:51:08 [INFO] [MiraiNative] [CQHTTP 日志] 日志系统初始化完成
+ 12:51:08 [INFO] [MiraiNative] [CQHTTP 日志] 请在 酷Q 主目录的 MiraiNative\data\io.github.richardchien.coolqhttpapi\log\ 中查看日志文件
+ 12:51:08 [INFO] [MiraiNative] [CQHTTP HTTP] 开启 HTTP 服务器成功，开始监听 http://[::]:5700
 ```
 5. 配置完成
 
