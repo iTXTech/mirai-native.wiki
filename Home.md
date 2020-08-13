@@ -53,7 +53,7 @@ Copyright (C) 2020 iTX Technologies All Rights Reserved.
 
 ## 如何获取及安装CQHTTP
 
-1. 加入Mirai官方群获取`http.dll`和`http.json`，或自行编译CQHTTP
+1. 从[CQHTTP](https://github.com/richardchien/coolq-http-api/releases)下载DLL和JSON文件
 1. 将 `libiconv.dll` 和 `sqlite3.dll` 放入 `MiraiConsole\plugins\MiraiNative\libraries` 文件夹
 1. 将 `http.dll`和`http.json` 放入 `MiraiConsole\plugins\MiraiNative\plugins` 文件夹
 1. 启动 `mirai console`
