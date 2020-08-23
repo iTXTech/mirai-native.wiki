@@ -1,6 +1,6 @@
-# Mirai Native API文档
+# Mirai Native 开发文档
 
-目前为止，所有`Mirai Native`独有API都位于`CQP.dll`，将来可能改变位置。
+目前为止，所有`Mirai Native`独有方法都位于`CQP.dll`，将来可能改变位置。
 
 `Mirai Native`独有API采用`__stdcall`方式导出，暂时采用酷Q风格传递复杂对象。
 
@@ -10,18 +10,28 @@
 
 基本同酷Q，二进制编码完成后进行Base64编码。
 
-1. 编码String：`字符串长度(Short)+字符串(ByteArray)`
+1. 编码字符串：`字符串长度(Short)+字符串(ByteArray)`
 1. 编码数组：`数组元素数量(Short)+数组元素`
 
-## APIs
+## `Mirai Native` 事件和方法
+
+### `pluginInfo`
+
+* 描述：返回插件的`JSON`数据。如果插件实现了此方法，`Mirai Native`就能直接从`DLL`中取得插件的`JSON`数据。如果独立的`JSON`文件同时存在，将优先从`JSON`文件中读取信息。
+* 参数：无
+* 返回值：`const char*`
+
+## `Mirai Native` APIs
 
 ### `isMiraiNative`
 
+* 描述：判断是否为 `Mirai Native`环境
 * 参数：无
 * 返回值：`int32_t`，永远为1
 
 ### `mQuoteMessage`
 
+* 描述：引用回复一条消息
 * 参数：
 
 1. `int32_t plugin_id` Native插件ID，启动时分配
@@ -32,6 +42,7 @@
 
 ### `mForwardMessage`
 
+* 描述：合并转发消息
 * 参数：
 
 1. `int32_t plugin_id` Native插件ID，启动时分配

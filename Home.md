@@ -5,28 +5,27 @@ Mirai Native Wiki, built by PeratX.
 Copyright (C) 2020 iTX Technologies All Rights Reserved.
 ```
 
-## [Mirai Native API 文档](NativeAPIs)
+## [Mirai Native 开发文档](NativeAPIs)
+
+## [Mirai Native 酷Q 兼容性信息](Docs)
 
 ## 致开发者
 
-* `DLL` 字符串编码采用 `GB18030`
+* 插件字符串编码采用 `GB18030`
 * `Mirai Native` 内部使用了非阻塞，协程实现具体功能，调用所有API都立即返回，但是也有劣势，比如无法得知消息是否发送成功
-* 如果您的插件仅使用了`酷Q`兼容API，则可遵循原有协议或闭源；如果您的插件使用了`Mirai`独有API，则 **必须** 遵循 `AGPL-v3` 开放所有源代码，详见[协议文本](https://github.com/iTXTech/mirai-native/blob/master/LICENSE)
+* `Mirai Native` 正在建设插件中心，如果您的插件想要在上面列出，您的插件**必须**遵循`AGPLv3`协议开源
 
 ## 使用 Mirai Native
 
 ### 运行环境
 
-* **Java 8+ 32位**，`Windows`环境，支持`wine`
+* **Java 8以上 32位**，`Windows`环境，支持`wine`
 * 可能需要管理员权限，因为需要在Java目录下创建数据文件夹，如果不想授权管理员权限，请将JRE移动到不需要管理员权限的目录下
-
-### Tips
-
-* 待 `Bot` 上线后才会调用插件的 `Enable` 事件，托班菜单内才可以禁用插件
+* 待 `Bot` 上线后才会调用插件的 `eventStartup` 和 `eventEnable` 事件，托班菜单内才可以禁用插件
 
 ### 安装 Mirai Native
 
-1. 从官方QQ群或 [Releases](https://github.com/iTXTech/mirai-native/releases) 获取 `mirai-native-x.x.x.jar`
+1. 从 [Releases](https://github.com/iTXTech/mirai-native/releases) 获取 `mirai-native-x.x.x.jar`
 1. 将其放置到 `mirai console` 运行目录的 `plugins` 目录下
 
 ## Mirai Native 目录结构
