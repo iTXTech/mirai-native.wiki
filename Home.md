@@ -14,6 +14,7 @@ Copyright (C) 2020 iTX Technologies All Rights Reserved.
 * 插件字符串编码采用 `GB18030`
 * `Mirai Native` 内部使用了非阻塞，协程实现具体功能，调用所有API都立即返回，但是也有劣势，比如无法得知消息是否发送成功
 * `Mirai Native` 正在建设插件中心，如果您的插件想要在上面列出，您的插件**必须**遵循`AGPLv3`协议开源
+* `Mirai Native`支持运行时重新载入插件文件，要求插件文件名结尾为 `.dev.dll`
 
 ## 使用 Mirai Native
 
